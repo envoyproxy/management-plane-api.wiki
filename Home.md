@@ -1,7 +1,7 @@
 Welcome to the management-plane-api wiki!
 
 # Docs
-- [User stories](https://docs.google.com/spreadsheets/d/1W5XHYH5WJjLCPZQwEwkvVs1pIY4XOPu7AqNTCAjFEVA/edit?usp=sharing)
+- [Fault Injection/Squeeze Testing user stories](https://docs.google.com/spreadsheets/d/1W5XHYH5WJjLCPZQwEwkvVs1pIY4XOPu7AqNTCAjFEVA/edit?usp=sharing)
 
 # Meeting Log
 - 4/24 @danielhochman and @haleyw met and started on user stories
