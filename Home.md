@@ -4,8 +4,8 @@ Welcome to the management-plane-api wiki!
 - [User stories](https://docs.google.com/spreadsheets/d/1W5XHYH5WJjLCPZQwEwkvVs1pIY4XOPu7AqNTCAjFEVA/edit?usp=sharing)
 
 # Meeting Log
-- 4/24 @danielhochman and @haley met and started on user stories
-- (planned) 5/6 - @danielhochman and @haley workshop next milestone
+- 4/24 @danielhochman and @haleyw met and started on user stories
+- (planned) 5/6 - @danielhochman and @haleyw workshop next milestone
 
 # Milestones
 - 5/15 - Draft proto definition for `Target`, list of nouns for future definition, and additional user stories
