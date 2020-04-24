@@ -8,4 +8,4 @@ Welcome to the management-plane-api wiki!
 - (planned) 5/6 - @danielhochman and @haley workshop next milestone
 
 # Milestones
-- 5/15 - Preliminary target definition, list of nouns for future definition, and additional user stories
+- 5/15 - Draft proto definition for `Target`, list of nouns for future definition, and additional user stories
